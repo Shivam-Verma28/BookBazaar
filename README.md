@@ -1,67 +1,58 @@
-📚 BookBazaar
+# 📚 BookBazaar  
 
-BookBazaar is a MERN Stack Project for managing books, users, and queries. It includes a React frontend and a Node.js + Express backend with MongoDB integration.
+**BookBazaar** is a full-stack **MERN** project for managing books, users, and queries.  
+It includes a **React (Vite)** frontend, a **Node.js + Express** backend, and **MongoDB** integration.  
 
-🚀 Features
+---
 
-User authentication & management
+## 🚀 Features  
+- 🔑 User authentication & management  
+- 📖 Browse and manage books  
+- ❓ Submit and handle user queries  
+- 🌐 REST API with Express  
+- 🗄️ MongoDB for database storage  
+- 📱 Fully responsive frontend  
 
-Browse and manage books
+---
 
-Submit and handle user queries
+## 🛠️ Tech Stack  
+- **Frontend:** React + Vite  
+- **Backend:** Node.js, Express.js  
+- **Database:** MongoDB (Mongoose ODM)  
+- **Other Tools:** dotenv, cors  
 
-REST API with Express
+---
 
-MongoDB for database storage
 
-Fully responsive frontend
+---
 
-🛠️ Tech Stack
+## ⚙️ Setup Instructions  
 
-Frontend: React + Vite
-
-Backend: Node.js, Express.js
-
-Database: MongoDB (Mongoose ODM)
-
-Other: dotenv, cors
-
-📂 Project Structure
-BookBazaar/
-│
-├── backend/             # Backend (Node + Express)
-│   ├── route/           # Routes (book, user, query)
-│   ├── index.js         # Server entry point
-│   └── .env             # Environment variables
-│
-├── frontend/            # Frontend (React + Vite)
-│   ├── src/             # React components
-│   ├── public/          # Static files
-│   └── vite.config.js   # Vite config
-│
-└── README.md
-
-⚙️ Setup Instructions
-1. Clone the Repository
-git clone https://github.com/your-username/BookBazaar.git
+### 1️⃣ Clone the Repository  
+git clone https://github.com/Shivam-Verma28/BookBazaar <br></br>
 cd BookBazaar
 
-2. Setup Backend
-cd backend
-npm install
+
+---
+
+### 2️⃣ Setup Backend  
+cd backend <br>  
+npm install <br><br>  
+
+Create a `.env` file inside backend/ and add: <br>  
+PORT=4000 <br>  
+MongoDBURI=your-mongodb-uri <br><br>  
+
+Start the backend: <br>  
+npm run dev <br><br>  
+
+### 3️⃣ Setup Frontend  
+cd ../frontend <br>  
+npm install <br>  
+npm run dev <br><br>  
+
+### ✅ Now open your browser at the URL shown in the terminal  
+(usually **http://localhost:5173**).  
+Backend runs on **http://localhost:4000**  
 
 
-Create a .env file in backend/:
-
-PORT=4000
-MongoDBURI=your-mongodb-uri
-
-
-Start backend:
-
-npm run dev
-
-3. Setup Frontend
-cd ../frontend
-npm install
-npm run dev
