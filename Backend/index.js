@@ -25,7 +25,8 @@ app.use(express.json());
 
 // Config
 const PORT = process.env.PORT || 4000;
-const URI = process.env.MONGO_URI;   // ✅ Corrected variable name
+   // ✅ Corrected variable name
+const URI = process.env.MongoDBURI;  // Match variable name exactly
 
 // Connect to MongoDB
 mongoose.connect(URI, {
